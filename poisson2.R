@@ -82,5 +82,5 @@ plot_sim_obs <- data_sim_obs |>
   guides(fill = "none") +
   scale_y_continuous(breaks = seq(0,100,20))
 
-plot_sim_obs
+plot_sim_obs 
 
