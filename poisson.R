@@ -60,5 +60,5 @@ plot_prob <- ggplot(data_obs_poisson, aes(
   guides(fill = "none") +
   scale_y_continuous(breaks = seq(0,0.8,0.1))
 
-plot_prob
+plot_prob 
 
