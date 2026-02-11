@@ -3,7 +3,7 @@ library(readxl)
 library(here)
 library(janitor)
 
-data_mgrossa <- read_excel(here("BIO299 - Arctica islandica_01_english.xlsx")) |> 
+data_mgrossa <- read_excel(here("Data/BIO299 - Arctica islandica_01_english.xlsx")) |> 
   clean_names() |> 
   filter(!station == 3, !is.na(nemertean_number)) |> 
   mutate(infection_status = ifelse(nemertean_number == 0, "uninfected","infected"),
